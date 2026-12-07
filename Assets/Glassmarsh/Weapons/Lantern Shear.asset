@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781d45d1ee3a5b9b5a5893a9c41a1292, type: 3}
+  m_Name: "Lantern Shear"
+  m_EditorClassIdentifier:
+  displayName: "Lantern Shear"
+  description: "A second cut follows the swing. Hold a corner for both strikes."
+  kind: 0
+  tint: {r: 0.976, g: 0.843, b: 0.541, a: 1}
+  damage: 42
+  cooldown: 0.79
+  reach: 2.6
+  projectileSpeed: 0
+  unlockAfterClears: 6
+  pattern: 2
+  count: 1
+  spread: 18
+  recoil: 0

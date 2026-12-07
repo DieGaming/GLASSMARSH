@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781d45d1ee3a5b9b5a5893a9c41a1292, type: 3}
+  m_Name: Ferry Disc
+  m_EditorClassIdentifier:
+  displayName: Ferry Disc
+  description: "Catch enemies on the way out and steer its return by moving."
+  kind: 2
+  damage: 20
+  cooldown: 0.57
+  reach: 6.4
+  projectileSpeed: 11
+  unlockAfterClears: 1
+  tint: {r: 0.61, g: 0.84, b: 1, a: 1}
+  pattern: 0
+  count: 1
+  spread: 18
+  recoil: 0

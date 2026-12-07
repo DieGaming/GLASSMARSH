@@ -1,0 +1,11 @@
+{
+    "m_Dictionary": {
+        "m_DictionaryValues": [
+            {
+                "type": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                "key": "buildOutputDirList",
+                "value": "{\"m_Value\":\"D:/Unity/Tugas AI/GAme;D:/Unity/Tugas AI/Builds/CrazyGamesRelease;D:/Unity/Tugas AI/Builds/CrazyGamesRelease_cg_intermediate_build;D:/Unity/Tugas AI/build;;;;;;\"}"
+            }
+        ]
+    }
+}

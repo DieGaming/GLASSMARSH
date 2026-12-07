@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781d45d1ee3a5b9b5a5893a9c41a1292, type: 3}
+  m_Name: "Millstone"
+  m_EditorClassIdentifier:
+  displayName: "Millstone"
+  description: "A broad returning disc sweeps packs. Keep enemies near its turning point."
+  kind: 2
+  tint: {r: 0.706, g: 0.698, b: 0.941, a: 1}
+  damage: 27
+  cooldown: 0.8
+  reach: 5
+  projectileSpeed: 9
+  unlockAfterClears: 7
+  pattern: 2
+  count: 1
+  spread: 18
+  recoil: 0.15

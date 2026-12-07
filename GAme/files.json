@@ -1,0 +1,6 @@
+{
+  "dataFile": "Build/GAme.data.br",
+  "codeFile": "Build/GAme.wasm.br",
+  "loaderFile": "Build/GAme.loader.js",
+  "frameworkFile": "Build/GAme.framework.js.br"
+}

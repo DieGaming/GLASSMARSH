@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6a49d0288cf2991f5d9da1ca613e766, type: 3}
+  m_Name: Sluice Draught
+  m_EditorClassIdentifier:
+  displayName: "Sluice Draught"
+  description: "Restore up to 34 health now. Repeatable."
+  kind: 19
+  amount: 34
+  familyFilter: 0
+  repeatable: 1
+  additionalEffects: []

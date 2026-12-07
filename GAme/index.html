@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, viewport-fit=cover, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes" />
+    <title>Unity Web Player | Tugas AI</title>
+    <style>
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        overflow: hidden;
+      }
+      #unity-canvas {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        touch-action: none;
+        user-select: none;
+        -webkit-touch-callout: none;
+      }
+      @media (pointer: coarse) {
+        #unity-canvas {
+          left: env(safe-area-inset-left);
+          top: env(safe-area-inset-top);
+          width: calc(100% - env(safe-area-inset-left) - env(safe-area-inset-right));
+          height: calc(100% - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+        }
+      }
+      #diagnostics-icon {
+        position: fixed;
+        bottom: 10px;
+        right: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas
+      id="unity-canvas"
+      width="960"
+      height="600"
+      tabindex="-1"
+      style="background: #231F20"
+    ></canvas>
+    <script src="Build/GAme.loader.js"></script>
+    <script>
+            createUnityInstance(document.querySelector("#unity-canvas"), {
+              arguments: [],
+              dataUrl: "Build/GAme.data.br",
+              frameworkUrl: "Build/GAme.framework.js.br",
+              codeUrl: "Build/GAme.wasm.br",
+              streamingAssetsUrl: "StreamingAssets",
+              companyName: "DefaultCompany",
+              productName: "Tugas AI",
+              productVersion: "1.0",
+              // matchWebGLToCanvasSize: false, // Uncomment this to separately control WebGL canvas render size and DOM element size.
+              devicePixelRatio: matchMedia("(pointer: coarse)").matches ? Math.min(devicePixelRatio, 1.5) : devicePixelRatio,
+            }).then((unityInstance) => {
+            }).catch((message) => {
+              alert(message);
+            });
+    </script>
+  </body>
+</html>
